@@ -1,0 +1,13 @@
+body {
+  padding: 15px;
+}
+.bank output {
+  border: 1px solid;
+  border-radius: 0.2px;
+  min-height: 15px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1ch;
+  padding: 1ch;
+}
